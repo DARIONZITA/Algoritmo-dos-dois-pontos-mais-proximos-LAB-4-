@@ -1,0 +1,11 @@
+SPACE CORP - RESULTADO DO PAR MAIS PROXIMO
+Data/Hora: 2026-01-22 21:18:06
+Ficheiro de Entrada: sat_coords.csv
+Total de Pontos: 500000
+
+Ponto A: ID=411151 | X=107,3749450000 | Y=62,9027850000
+Ponto B: ID=243788 | X=107,3747430000 | Y=62,9029420000
+Distancia Minima: 0,0002558378
+Comparacoes: 606823
+Tempo (ms): 1406,99
+Memoria (MB): 9,96
